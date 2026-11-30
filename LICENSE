@@ -1,0 +1,77 @@
+System Monitor
+Copyright (c) 2026 Brian Bearchief (FearlessInnovations). All rights reserved.
+
+This software, including its source code, compiled programs, user interface,
+graphics and documentation (together, the "Software"), is the property of
+Brian Bearchief (the "Author") and is protected by copyright law. It is not
+open source. No licence or other right is granted except as set out below.
+
+1. Permission to use
+
+   You may download, install and run unmodified copies of the compiled
+   program, free of charge, for your own personal or internal use, provided
+   that you obtained the copy from the Author directly or from the Author's
+   official releases page:
+   https://github.com/FearlessInnovations/system-monitor-releases
+
+   The program may download and install updates published by the Author.
+   Those updates are covered by this same licence.
+
+2. Restrictions
+
+   Unless the Author has given you written permission, you may not:
+
+   a. copy, publish, share, sell, rent, lend or otherwise distribute the
+      Software or any part of it, other than by pointing others to the
+      official releases page;
+   b. modify, translate, adapt or create derivative works of the Software;
+   c. decompile, disassemble or reverse engineer the Software, except to the
+      extent that applicable law expressly permits it despite this
+      limitation;
+   d. remove or alter this notice, or any copyright or other notice in the
+      Software;
+   e. use the Author's name or the FearlessInnovations name to endorse or
+      promote anything without permission.
+
+3. Source code
+
+   Access to the source code, where given, is for viewing only. It grants no
+   right to use, copy, modify or distribute it.
+
+4. Third-party components
+
+   The Software includes components made by others, which remain under their
+   own licences and are not covered by this one:
+
+   - PawnIO driver installer (PawnIO_setup.exe), GPL-2.0,
+     https://github.com/namazso/PawnIO
+   - IntelMSR module (IntelMSR.bin), LGPL-2.1,
+     https://github.com/namazso/PawnIO.Modules
+   - Fira Sans Condensed, B612, IBM Plex Mono, Share Tech Mono and VT323
+     typefaces, SIL Open Font License 1.1 (their notices are included with the source code)
+
+   Nothing in this licence limits your rights under those licences.
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+6. Limitation of liability
+
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+7. Termination
+
+   This permission ends automatically if you break any of these terms. You
+   must then stop using the Software and delete every copy of it you have.
+
+The Author may offer the Software under different terms in the future. Any
+such change applies only to versions released under those new terms.
+
+For permission beyond these terms, contact the Author through
+https://github.com/FearlessInnovations.
